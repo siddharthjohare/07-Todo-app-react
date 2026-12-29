@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import Navigation from "./components/Navigation";
 import TodoForm from "./components/TodoForm";
 import TodoList from "./components/TodoList";
-import "./App.css"; // Isme purani wali saari CSS daal dena
+import "./App.css"; // 
 
 const App = () => {
   // ─── 1. State Initialization (Using LocalStorage) ───
